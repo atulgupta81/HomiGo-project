@@ -229,7 +229,7 @@ This project is licensed under the MIT License.
 
 ## 👨‍💻 Author
 
-Utkarsh Raj
+Atul Gupta
 
 ## 🤝 Contributing
 
